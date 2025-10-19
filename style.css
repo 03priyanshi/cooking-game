@@ -1,0 +1,128 @@
+body {
+  font-family: "Comic Sans MS", sans-serif;
+  background: #fff3cd;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+h1 {
+  color: #ff6347;
+  margin-top: 20px;
+}
+
+.game-area {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  margin-top: 40px;
+}
+
+.ingredients, .plate {
+  border: 3px dashed #ffa500;
+  border-radius: 20px;
+  background-color: #fff8dc;
+  padding: 20px;
+  width: 40%;
+  min-height: 250px;
+  position: relative;
+}
+
+.ingredients h2, .plate h2 {
+  color: #ff8c00;
+}
+
+.item {
+  margin: 10px;
+  padding: 10px;
+  display: inline-block;
+  border-radius: 10px;
+  background: #f5deb3;
+  cursor: grab;
+  font-weight: bold;
+  font-size: 18px;
+  transition: transform 0.2s;
+}
+
+.item:hover {
+  transform: scale(1.1);
+}
+
+.plate {
+  background: #fffaf0;
+  transition: box-shadow 0.4s;
+}
+
+.plate.dragover {
+  border-color: #32cd32;
+  background: #f0fff0;
+}
+
+.plate.complete {
+  box-shadow: 0 0 25px 10px rgba(255, 223, 0, 0.8);
+  animation: glow 1s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 15px 5px rgba(255, 223, 0, 0.6); }
+  to { box-shadow: 0 0 35px 15px rgba(255, 223, 0, 1); }
+}
+
+.controls {
+  margin-top: 20px;
+}
+
+button {
+  background: #ff4500;
+  color: white;
+  font-size: 18px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 5px;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #e63e00;
+}
+
+#message {
+  font-size: 22px;
+  color: #2e8b57;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+#foodImage img {
+  width: 200px;
+  margin-top: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Confetti */
+.confetti {
+  position: fixed;
+  width: 10px;
+  height: 10px;
+  top: -10px;
+  background-color: #f00;
+  opacity: 0.8;
+  animation: fall 3s linear infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(100vh) rotate(720deg);
+    opacity: 0;
+  }
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cooking Game for Kids 🍳</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1 id="level-title">🥪 Level 1: Make a Sandwich!</h1>
+  <p>Drag all the ingredients onto the plate!</p>
+
+  <div class="game-area">
+    <div class="ingredients" id="ingredientsBox">
+      <h2>Ingredients</h2>
+      <!-- Items will be added dynamically -->
+    </div>
+
+    <div class="plate" id="plateBox">
+      <h2>Plate</h2>
+      <p>Drop items here!</p>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button id="resetBtn">Reset</button>
+    <button id="nextLevelBtn" style="display: none;">Next Level ➡️</button>
+  </div>
+
+  <div id="message"></div>
+  <div id="foodImage" style="display:none;">
+    <img id="finalFood" src="" alt="Finished Dish" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
